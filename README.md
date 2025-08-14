@@ -68,12 +68,6 @@ lib/
 
 ---
 
-## 📸 Capturas de pantalla *(opcional)*
-
-> Aquí puedes agregar imágenes de la app para mostrar su diseño y funcionalidades.
-
----
-
 ## 📄 Licencia
 
 Este proyecto está bajo la licencia **MIT**.  
