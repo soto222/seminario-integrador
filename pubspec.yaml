@@ -1,0 +1,60 @@
+name: moodi_app
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  intl: any
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  http: ^1.4.0
+  provider: ^6.1.2
+  flutter_svg: ^2.0.10+1
+  table_calendar: ^3.0.9
+  flutter_local_notifications: ^19.2.1
+  timezone: ^0.10.1
+  fl_chart: ^0.68.0
+  flutter_animate: ^4.5.0
+  url_launcher: ^6.2.6
+  lottie: ^3.1.0
+  sqflite_common_ffi: ^2.3.0
+  webview_flutter: ^4.4.1
+  uuid: ^4.3.3
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.17.4
+  cloud_firestore: ^4.15.0
+  firebase_database: ^10.4.0
+  connectivity_plus: ^5.0.2
+  google_sign_in: ^6.1.0
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/lottie/koala.json
+    - assets/profile-placeholder.png
+    - assets/fondo-login.jpg
+    - assets/lottie/empty-meds.json
+    - assets/images/empty-meds.json
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"

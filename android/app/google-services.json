@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "54116842553",
+    "firebase_url": "https://moodi-6d2ec-default-rtdb.firebaseio.com",
+    "project_id": "moodi-6d2ec",
+    "storage_bucket": "moodi-6d2ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:54116842553:android:f9e6205b19f9bf5244a1e8",
+        "android_client_info": {
+          "package_name": "com.moodi.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "54116842553-4hdprf88e3j3cpk0f4fbdhfm4rvs9cs5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.moodi.app",
+            "certificate_hash": "5523cb9ea414b3c413a3c87ff5e3e5eb1e5d4aa6"
+          }
+        },
+        {
+          "client_id": "54116842553-amsugtinaidhsi6r5cf2evl2j37prgsu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBp0oBTTbyU_i7JhI2jmjDdqgbNtJgMOV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "54116842553-amsugtinaidhsi6r5cf2evl2j37prgsu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
